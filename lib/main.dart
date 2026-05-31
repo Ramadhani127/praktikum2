@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'page.dart'; // Mengimpor berkas page.dart
 import 'page2.dart';
+import 'page3.dart';
 
 void main() {
   runApp(const MyApp());
@@ -35,7 +36,7 @@ class _MainNavBarState extends State<MainNavBar> {
   List<Widget> _pages(onTabChange) => [
     WelcomePage(onTabChange: onTabChange),
     Page2(),
-    Center(child: Text('Profile', style: TextStyle(fontSize: 24))),
+    const Page3(),
   ];
 
   void _onItemTapped(int index) {
